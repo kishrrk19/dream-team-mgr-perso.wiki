@@ -17,11 +17,10 @@
 | **Name** | Text | 50 | Yes | Java |
 
 ### Modèle Conceptuel des Données (MCD) 
-![image](https://github.com/user-attachments/assets/596841ac-700f-4de3-98a9-3da98f742359)
+<img width="1199" height="363" alt="image" src="https://github.com/user-attachments/assets/31bae392-d2b3-449f-9d69-255330bc5281" />
 
 ### Modèle Logique des Données Relationnelle (MLD-R)
-![Screenshot 2024-09-27 at 15 49 09](https://github.com/user-attachments/assets/b1aa1fa8-c559-4df5-8ae8-3b12e4188638)
-
+<img width="987" height="381" alt="image" src="https://github.com/user-attachments/assets/303e91f9-016e-4757-ab4e-7e443a45b60f" />
 
 ### Modèle Physique des Données (MPD)
 ```sql
